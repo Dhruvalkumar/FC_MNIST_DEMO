@@ -1,0 +1,21 @@
+# Ignore large Vivado generated folders
+*.html
+*.xml
+*.log
+*.jou
+*.dir/
+*.gen/
+*.runs/
+*.srcs/utils_1/
+*.ip_user_files/
+*.hw/
+*.sim/
+*.cache/
+.Xil/
+
+# Specifically keep these files
+!*.xpr
+!*.vhd
+!*.vhdl
+!*.xdc
+!*.txt
